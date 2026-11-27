@@ -1,0 +1,9 @@
+{
+  "autopins.configuration.title": "AutoPins Configs",
+  "autopins.configuration.section.autopins.client.toml": "AutoPins Client",
+  "autopins.configuration.section.autopins.client.toml.title": "AutoPins Client",
+  "autopins.configuration.pinNetherPortals": "Pin Nether portals",
+  "autopins.configuration.pinEndPortals": "Pin End portals and gateways",
+  "autopins.configuration.removeMissing": "Remove pins when the block is gone",
+  "autopins.configuration.scanRange": "Portal scan range (blocks)"
+}
